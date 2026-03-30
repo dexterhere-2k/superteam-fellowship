@@ -9,3 +9,6 @@ pub use _06_form_pipeline::*;
 
 pub mod _07_wrapper;
 pub use _07_wrapper::*;
+
+pub mod _08_associated_types;
+pub use _08_associated_types::*;
