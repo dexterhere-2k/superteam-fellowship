@@ -12,3 +12,6 @@ pub use _07_wrapper::*;
 
 pub mod _08_associated_types;
 pub use _08_associated_types::*;
+
+pub mod _09_custom_operators;
+pub use _09_custom_operators::*;

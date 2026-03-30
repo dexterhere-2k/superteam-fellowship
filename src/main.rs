@@ -1,5 +1,5 @@
-mod week02_rust_advanced;
+mod week_02_rust_advance;
 
 fn main() {
-    week02_rust_advanced::finish();
+    week_02_rust_advance::f();
 }
