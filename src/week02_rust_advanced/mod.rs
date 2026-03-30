@@ -6,3 +6,6 @@ pub use _05_runtime_pol::*;
 
 pub mod _06_form_pipeline;
 pub use _06_form_pipeline::*;
+
+pub mod _07_wrapper;
+pub use _07_wrapper::*;
