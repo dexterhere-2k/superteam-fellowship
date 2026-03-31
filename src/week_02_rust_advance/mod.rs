@@ -15,3 +15,12 @@ pub use _08_associated_types::*;
 
 pub mod _09_custom_operators;
 pub use _09_custom_operators::*;
+
+pub mod _10_fxnaspar;
+pub use _10_fxnaspar::*;
+
+pub mod _11_unnamestypes;
+pub use _11_unnamestypes::*;
+
+pub mod _12_med_pattern;
+pub use _12_med_pattern::*;
