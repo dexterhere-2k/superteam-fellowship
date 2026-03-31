@@ -39,3 +39,6 @@ pub use _21_hard_arc::*;
 
 pub mod _14_unsafe_hard;
 pub use _14_unsafe_hard::*;
+
+pub mod _15_unsafe_hard_wrapper;
+pub use _15_unsafe_hard_wrapper::*;
