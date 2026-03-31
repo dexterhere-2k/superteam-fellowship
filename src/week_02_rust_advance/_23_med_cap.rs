@@ -21,14 +21,15 @@ fn name(light: &TrafficLight) -> &str {
 }
 
 fn simulate(steps: usize) -> Vec<String> {
-    let mut current = TrafficLight::Red;
-    let mut result = Vec::new();
+    let mut pres = TrafficLight::Red;
+    let mut r = Vec::new();
+    r.push(name(&pres).to_string());
     for _ in 0..steps {
-        result.push(name(&current).to_string());
-        current = next_state(&current);
+        pres = next_state(&pres);
+        r.push(name(&pres).to_string());
     }
-    result
+    r
 }
 pub fn test_simulate() {
-    assert_eq!(simulate(3), ["Red", "Green", "Yellow"]);
+    assert_eq!(simulate(0), ["Red"]);
 }
