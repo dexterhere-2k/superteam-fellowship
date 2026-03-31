@@ -27,3 +27,6 @@ pub use _12_med_pattern::*;
 
 pub mod _13_hard_pattern;
 pub use _13_hard_pattern::*;
+
+pub mod _19_med_concurrency;
+pub use _19_med_concurrency::*;
