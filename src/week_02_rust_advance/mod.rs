@@ -24,3 +24,6 @@ pub use _11_unnamestypes::*;
 
 pub mod _12_med_pattern;
 pub use _12_med_pattern::*;
+
+pub mod _13_hard_pattern;
+pub use _13_hard_pattern::*;
