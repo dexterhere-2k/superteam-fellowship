@@ -1,5 +1,5 @@
 mod week_02_rust_advance;
 
 fn main() {
-    week_02_rust_advance::test_safe_array();
+    week_02_rust_advance::test_box();
 }
