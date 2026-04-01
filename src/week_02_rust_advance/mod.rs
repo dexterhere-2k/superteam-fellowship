@@ -48,3 +48,9 @@ pub use _01_box::*;
 
 pub mod _23_med_cap;
 pub use _23_med_cap::*;
+
+pub mod _25_hard_cap_recursive;
+pub use _25_hard_cap_recursive::*;
+
+pub mod _16_med_macro;
+pub use _16_med_macro::*;
