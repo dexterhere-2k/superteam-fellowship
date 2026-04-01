@@ -60,3 +60,6 @@ pub use _17_med_macros_pattern::*;
 
 pub mod _26_hard_cap_cache;
 pub use _26_hard_cap_cache::*;
+
+pub mod _18_hard_macro;
+pub use _18_hard_macro::*;
