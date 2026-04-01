@@ -1,20 +1,22 @@
-use crate::week_02_rust_advance::_08_associated_types;
-
 fn parse_command(input: &str) -> String {
-    let tokens: Vec<&str> = input.split_whitespace().collect();
-    // Match on tokens.as_slice()
-    match tokens.as_slice() {
-        ["quit"] => format!("Goodbye"),
-        ["echo", r @ ..] => format!("{}", r.join(" ")),
-        ["add", a, b] => format!("{}", a.parse::<i32>().unwrap() + b.parse::<i32>().unwrap()),
-        ["repeat", n, r @ ..] => {
-            let msg = r.join(" ");
-            std::iter::repeat(msg)
-                .take(n.parse::<usize>().unwrap())
-                .collect::<Vec<_>>()
-                .join(" ")
+    let words: Vec<&str> = input.split_whitespace().collect();
+
+    match words.as_slice() {
+        ["quit"] => "Goodbye".to_string(),
+
+        ["echo", rest @ ..] => rest.join(" "),
+
+        ["add", x, y] => {
+            let sum: i32 = x.parse::<i32>().unwrap() + y.parse::<i32>().unwrap();
+            sum.to_string()
         }
-        _ => format!("Unknown"),
+
+        ["repeat", n, msg] => {
+            let count: usize = n.parse().unwrap();
+            vec![*msg; count].join(" ")
+        }
+
+        _ => "Unknown".to_string(),
     }
 }
 pub fn test_parse_command() {
