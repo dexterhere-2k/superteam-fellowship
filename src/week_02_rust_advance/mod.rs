@@ -54,3 +54,9 @@ pub use _25_hard_cap_recursive::*;
 
 pub mod _16_med_macro;
 pub use _16_med_macro::*;
+
+pub mod _17_med_macros_pattern;
+pub use _17_med_macros_pattern::*;
+
+pub mod _26_hard_cap_cache;
+pub use _26_hard_cap_cache::*;
