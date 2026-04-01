@@ -17,7 +17,7 @@ impl Add for Vec2 {
 }
 impl fmt::Display for Vec2 {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(f, "({}., {})", self.x, self.y)
+        write!(f, "({:.1}, {:.1})", self.x as f64, self.y as f64)
     }
 }
 // Implement Add for Vec2
